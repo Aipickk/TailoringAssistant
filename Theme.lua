@@ -50,6 +50,55 @@ local TITLE = {
     GameFontNormal = true, GameFontNormalSmall = true,
 }
 
+-- A font file the game has not loaded yet can leave a FontString blank, and
+-- the game does not draw it again while its text stays the same (seen in
+-- game on 1 December 2026: the step page stayed empty). So both fonts are
+-- loaded as soon as the addon loads, and every themed FontString is drawn
+-- again a few times after login.
+local themed = setmetatable({}, { __mode = "k" })
+
+local preload = CreateFrame("Frame", nil, UIParent)
+preload:SetSize(1, 1)
+preload:SetPoint("TOPLEFT", UIParent, "BOTTOMRIGHT", 100, -100)
+preload:SetAlpha(0)
+for _, path in ipairs({ ns.THEME.titleFont, ns.THEME.bodyFont }) do
+    for _, size in ipairs({ 10, 12, 13, 14, 16, 18 }) do
+        local fs = preload:CreateFontString(nil, "OVERLAY")
+        pcall(fs.SetFont, fs, path, size, "")
+        fs:SetText("Aa\195\169\195\160 0123")
+    end
+end
+
+local function Redraw(fs)
+    local font = themed[fs]
+    if not font then
+        return
+    end
+    pcall(fs.SetFont, fs, font[1], font[2], font[3])
+    local text = fs:GetText()
+    if text and text ~= "" then
+        fs:SetText(" ")
+        fs:SetText(text)
+    end
+end
+
+function ns.RedrawFonts()
+    for fs in pairs(themed) do
+        Redraw(fs)
+    end
+end
+
+local redrawFrame = CreateFrame("Frame")
+redrawFrame:RegisterEvent("PLAYER_LOGIN")
+redrawFrame:RegisterEvent("PLAYER_ENTERING_WORLD")
+redrawFrame:SetScript("OnEvent", function()
+    if C_Timer and C_Timer.After then
+        for _, delay in ipairs({ 0.5, 2, 5 }) do
+            C_Timer.After(delay, ns.RedrawFonts)
+        end
+    end
+end)
+
 function ns.ThemeFont(fs, template)
     if not (fs and fs.GetFont and fs.SetFont) then
         return
@@ -62,11 +111,14 @@ function ns.ThemeFont(fs, template)
     local isTitle = TITLE[template]
     local path = isTitle and theme.titleFont or theme.bodyFont
     local scale = isTitle and theme.titleScale or theme.bodyScale
-    local ok, done = pcall(fs.SetFont, fs, path, math.floor(size * scale + 0.5), flags or "")
+    local newSize = math.floor(size * scale + 0.5)
+    local ok, done = pcall(fs.SetFont, fs, path, newSize, flags or "")
     if not ok or done == false then
         if template then
             fs:SetFontObject(template)
         end
+    else
+        themed[fs] = { path, newSize, flags or "" }
     end
 end
 

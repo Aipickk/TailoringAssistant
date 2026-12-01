@@ -842,6 +842,9 @@ function ns.ShowWindow(tab)
     ns.db.shown = true
     frame:Show()
     ns.SelectTab(tab or ns.db.tab or "step")
+    if ns.RedrawFonts then
+        ns.RedrawFonts()
+    end
 end
 
 -- Opens the window glued to the right of another frame (the profession
@@ -861,6 +864,9 @@ function ns.ShowNextTo(anchor)
     end
     frame:Show()
     ns.SelectTab(ns.db.tab or "step")
+    if ns.RedrawFonts then
+        ns.RedrawFonts()
+    end
     return true
 end
 
