@@ -115,3 +115,11 @@ L["REP_NEEDED"] = " (%s : %s)"
 L["REP_R"] = "Révéré"
 L["REP_E"] = "Exalté"
 L["SCARLET_ENCLAVE"] = "Tombe dans l'Enclave écarlate (guide Couture de Wowhead ; aucun monstre indiqué pour l'instant)"
+
+-- Équipement à fabriquer et porter
+L["GEAR_TITLE"] = "À fabriquer pour t'équiper :"
+L["GEAR_LINE"] = "- |c%s%s|r (niveau %d), %s"
+L["GEAR_KNOWN"] = "recette connue"
+L["GEAR_SOURCE_trainer"] = "recette chez ton maître"
+L["GEAR_SOURCE_other"] = "patron à trouver"
+L["GEAR_PATTERN_AT"] = "patron : %s"

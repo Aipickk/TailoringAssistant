@@ -495,6 +495,125 @@ end
 
 ns.OnProfessionShown, ns.OnProfessionClosed = OnProfessionShown, OnProfessionClosed
 
+----------------------------------------------------------------------
+-- Gear to craft and wear
+----------------------------------------------------------------------
+
+local ARMOR, CLOTH = 4, 1
+local CLOTH_CLASSES = { MAGE = true, PRIEST = true, WARLOCK = true }
+
+-- Can this class make good use of the piece? Cloth armor for the cloth
+-- wearers, cloaks for everyone.
+local function Suits(class, classID, subClassID, equipLoc)
+    if classID ~= ARMOR then
+        return false
+    end
+    if equipLoc == "INVTYPE_CLOAK" then
+        return true
+    end
+    return subClassID == CLOTH and CLOTH_CLASSES[class] or false
+end
+
+local function ItemInfoInstant(itemID)
+    local getter = (C_Item and C_Item.GetItemInfoInstant) or GetItemInfoInstant
+    if not getter then
+        return nil
+    end
+    local _, _, _, equipLoc, _, classID, subClassID = getter(itemID)
+    return classID, subClassID, equipLoc
+end
+
+local SLOT_IDS = {
+    INVTYPE_HEAD = { 1 }, INVTYPE_SHOULDER = { 3 }, INVTYPE_CHEST = { 5 }, INVTYPE_ROBE = { 5 },
+    INVTYPE_WAIST = { 6 }, INVTYPE_LEGS = { 7 }, INVTYPE_FEET = { 8 }, INVTYPE_WRIST = { 9 },
+    INVTYPE_HAND = { 10 }, INVTYPE_CLOAK = { 15 },
+}
+
+local function RequiredLevel(itemID)
+    local getter = (C_Item and C_Item.GetItemInfo) or GetItemInfo
+    if not getter then
+        return nil
+    end
+    local _, _, _, _, minLevel = getter(itemID)
+    return minLevel
+end
+
+local function IsEquipped(itemID)
+    local check = (C_Item and C_Item.IsEquippedItem) or IsEquippedItem
+    return check and check(itemID) and true or false
+end
+
+-- True when the player already has this piece (worn, in the bags or the
+-- bank), or already wears something of the same or higher level in that slot.
+local function AlreadyCovered(itemID, equipLoc, reqLevel)
+    if IsEquipped(itemID) or ns.GetItemCount(itemID) > 0 then
+        return true
+    end
+    for _, slot in ipairs(SLOT_IDS[equipLoc] or {}) do
+        local worn = GetInventoryItemID and GetInventoryItemID("player", slot)
+        if worn then
+            local level = RequiredLevel(worn)
+            if level and level >= reqLevel then
+                return true
+            end
+        end
+    end
+    return false
+end
+
+local recipeBySpell
+local function RecipeOf(spell)
+    if not recipeBySpell then
+        recipeBySpell = {}
+        for _, recipe in ipairs(ns.RECIPES) do
+            recipeBySpell[recipe.spell] = recipe
+        end
+    end
+    return recipeBySpell[spell]
+end
+
+-- Up to "count" pieces the player can craft now and wear soon, one per slot.
+-- Pieces the player already has, or slots already filled with gear of the
+-- same or higher level, are left out. Pieces whose recipe is known, that
+-- still give skill points, and of better quality come first.
+-- Returns { { spell, item, level, quality, recipe, known }, ... }
+function ns.GearSuggestions(skill, count)
+    if not ns.GEAR or not UnitClass then
+        return {}
+    end
+    local _, class = UnitClass("player")
+    local level = UnitLevel and UnitLevel("player") or 1
+    local best = {}
+    for _, g in ipairs(ns.GEAR) do
+        local spell, item, green, reqLevel, quality = g[1], g[2], g[3], g[4], g[5]
+        local recipe = RecipeOf(spell)
+        if recipe and ns.RecipeForPlayer(recipe) and recipe.skill <= skill
+            and reqLevel <= level + 3 and reqLevel >= level - 4 then
+            local classID, subClassID, equipLoc = ItemInfoInstant(item)
+            if classID and Suits(class, classID, subClassID, equipLoc)
+                and not AlreadyCovered(item, equipLoc, reqLevel) then
+                local known = ns.KnowsRecipe(spell)
+                local score = (known and 1000 or 0) + ((green == 0 or skill < green) and 100 or 0)
+                    + quality * 10 + reqLevel
+                local slot = equipLoc or tostring(classID)
+                if not best[slot] or best[slot].score < score then
+                    best[slot] = { spell = spell, item = item, level = reqLevel, quality = quality,
+                        recipe = recipe, known = known, score = score }
+                end
+            end
+        end
+    end
+    local list = {}
+    for _, entry in pairs(best) do
+        list[#list + 1] = entry
+    end
+    table.sort(list, function(a, b) return a.score > b.score end)
+    while #list > (count or 3) do
+        table.remove(list)
+    end
+    return list
+end
+
 -- The rank to train next, if the player is close to their current cap
 -- and allowed to train it. Returns the rank table or nil.
 function ns.NextRankHint(skill, maxSkill)

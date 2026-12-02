@@ -114,3 +114,11 @@ L["REP_NEEDED"] = " (%s: %s)"
 L["REP_R"] = "Revered"
 L["REP_E"] = "Exalted"
 L["SCARLET_ENCLAVE"] = "Drops in the Scarlet Enclave (Wowhead's Tailoring guide; no monster listed yet)"
+
+-- Gear to craft and wear
+L["GEAR_TITLE"] = "To craft and wear yourself:"
+L["GEAR_LINE"] = "- |c%s%s|r (level %d), %s"
+L["GEAR_KNOWN"] = "recipe known"
+L["GEAR_SOURCE_trainer"] = "recipe at your trainer"
+L["GEAR_SOURCE_other"] = "pattern to find"
+L["GEAR_PATTERN_AT"] = "pattern: %s"
