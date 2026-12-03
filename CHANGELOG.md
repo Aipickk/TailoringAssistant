@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1
+
+- French client: the Nightclaw Druids and Barkskin Burrow reputations now show their French names (Druides et druidesses de la Noctegriffe, Terrier des Peau-d’écorce), now that Wowhead has them.
+- Pattern: Scarlet Augur's Vestments checked again on 3 December 2026: Wowhead still lists no monster, only a drop in the Scarlet Enclave.
+
 ## 1.1.0
 
 - New "To craft and wear yourself" list on the step page: up to 3 pieces to craft for your level, one per slot (cloth armor for Mages, Priests and Warlocks, cloaks for every class), with where to get the pattern.

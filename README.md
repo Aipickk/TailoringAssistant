@@ -33,7 +33,7 @@
 - The bank is only counted after you have opened it once in the session.
 - The route follows Wowhead's Tailoring leveling guide for WoW Forever (updated 4 November 2026). From 234 it uses patterns sold by Darnall (Moonglade), Pexmit (Mount Hyjal) and Mishta (Silithus).
 - Recipes, materials and where to get each pattern come from Wowhead's WoW Forever database (1 December 2026). The trainers come from Wowhead's Tailoring Overview for WoW Forever (21 November 2026).
-- For Pattern: Scarlet Augur's Vestments, Wowhead only says it drops in the Scarlet Enclave and lists no monster yet: the addon says so instead of guessing.
+- For Pattern: Scarlet Augur's Vestments, Wowhead only says it drops in the Scarlet Enclave and lists no monster yet (checked again on 3 December 2026): the addon says so instead of guessing.
 - Patterns that need a reputation show the faction and the standing needed (Thorium Brotherhood, Cenarion Circle, Timbermaw Hold, Zandalar Tribe, Argent Dawn and the new WoW Forever factions).
 
 ## License
@@ -42,7 +42,7 @@ MIT. Made by Aipickk.
 
 ## Names in French
 
-On a French client, the names of vendors, trainers, monsters, quests and containers are shown in French. They come from Wowhead's French WoW Forever pages and from the French World of Warcraft Classic database of pfQuest (github.com/shagu/pfQuest, MIT license).
+On a French client, the names of vendors, trainers, monsters, quests, containers and reputations are shown in French. They come from Wowhead's French WoW Forever pages and from the French World of Warcraft Classic database of pfQuest (github.com/shagu/pfQuest, MIT license).
 
 ## Fonts
 
@@ -85,7 +85,7 @@ The window uses Playfair Display SC and Lora, under the SIL Open Font License (l
 - La banque n'est comptée qu'après l'avoir ouverte une fois dans la session.
 - La route suit le guide de la Couture de Wowhead pour WoW Forever (mis à jour le 4 novembre 2026). À partir de 234, elle utilise des patrons vendus par Darnall (Reflet-de-Lune), Pexmit (mont Hyjal) et Mishta (Silithus).
 - Les recettes, les composants et où trouver chaque patron viennent de la base WoW Forever de Wowhead (1er décembre 2026). Les maîtres viennent de la présentation de la Couture de Wowhead pour WoW Forever (21 novembre 2026).
-- Pour le patron « Scarlet Augur's Vestments » (nom anglais), Wowhead dit seulement qu'il tombe dans l'Enclave écarlate, sans nommer de monstre pour l'instant : l'addon le dit au lieu de deviner.
+- Pour le patron « Scarlet Augur's Vestments » (nom anglais), Wowhead dit seulement qu'il tombe dans l'Enclave écarlate, sans nommer de monstre pour l'instant (vérifié à nouveau le 3 décembre 2026) : l'addon le dit au lieu de deviner.
 - Les patrons qui demandent une réputation affichent la faction et le niveau de réputation demandé (Confrérie du thorium, Cercle cénarien, Grumegueules, Tribu Zandalar, Aube d'argent et les nouvelles factions de WoW Forever).
 
 ## Licence
@@ -94,7 +94,7 @@ MIT. Fait par Aipickk.
 
 ## Noms en français
 
-Sur un client français, les noms des vendeurs, des maîtres, des monstres, des quêtes et des conteneurs sont en français. Ils viennent des pages françaises WoW Forever de Wowhead et de la base française de World of Warcraft Classic de pfQuest (github.com/shagu/pfQuest, licence MIT).
+Sur un client français, les noms des vendeurs, des maîtres, des monstres, des quêtes, des conteneurs et des réputations sont en français. Ils viennent des pages françaises WoW Forever de Wowhead et de la base française de World of Warcraft Classic de pfQuest (github.com/shagu/pfQuest, licence MIT).
 
 ## Polices
 
