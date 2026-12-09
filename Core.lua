@@ -314,7 +314,11 @@ function ns.RecipeHowText(recipe, maxLines)
         return trainers ~= "" and string.format(ns.L["SOURCE_TRAINER_AT"], trainers) or ns.L["SOURCE_TRAINER"]
     elseif recipe.source == "quest" then
         local quest = ns.QuestText(recipe)
-        return quest and string.format(ns.L["FROM_QUEST"], quest) or ns.L["SOURCE_UNKNOWN"]
+        local text = quest and string.format(ns.L["FROM_QUEST"], quest) or ns.L["SOURCE_UNKNOWN"]
+        if recipe.note and ns.L[recipe.note] then
+            text = text .. "\n" .. ns.L[recipe.note]
+        end
+        return text
     elseif recipe.source == "unknown" then
         return ns.L["SOURCE_UNKNOWN"]
     end

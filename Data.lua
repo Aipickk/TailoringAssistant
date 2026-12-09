@@ -429,7 +429,7 @@ ns.RECIPES = {
     { spell = 18452, product = 14140, skill = 280, source = "item", item = 14509, mats = { { 14048, 4 }, { 14342, 6 }, { 12800, 1 }, { 12810, 2 }, { 14341, 2 } } }, -- Mooncloth Circlet
     { spell = 22869, product = 18409, skill = 280, source = "item", item = 18417, mats = { { 14048, 12 }, { 14342, 6 }, { 13926, 2 }, { 14341, 2 } } }, -- Mooncloth Gloves
     { spell = 1224609, product = 0, skill = 280, source = "item", item = 238300, mats = { { 12938, 1 }, { 12811, 1 }, { 14048, 12 } } }, -- Scarlet Augur's Vestments
-    { spell = 19435, product = 15802, skill = 285, source = "quest", quests = { { "Sacred Cloth", 6032, 1216, 55, 2 } }, side = "H", mats = { { 14048, 6 }, { 14342, 4 }, { 7971, 2 }, { 14341, 1 } } }, -- Mooncloth Boots
+    { spell = 19435, product = 15802, skill = 285, source = "quest", quests = { { "Sacred Cloth", 6032, 1216, 55, 3 } }, note = "NOTE_MOONCLOTH_BOOTS", mats = { { 14048, 6 }, { 14342, 4 }, { 7971, 2 }, { 14341, 1 } } }, -- Mooncloth Boots
     { spell = 24902, product = 20539, skill = 285, source = "item", item = 20548, mats = { { 14048, 2 }, { 20520, 6 }, { 14256, 2 }, { 12810, 2 }, { 14227, 2 } } }, -- Runed Stygian Belt
     { spell = 24903, product = 20537, skill = 285, source = "item", item = 20547, mats = { { 14048, 4 }, { 20520, 6 }, { 14256, 4 }, { 12810, 2 }, { 14227, 2 } } }, -- Runed Stygian Boots
     { spell = 24901, product = 20538, skill = 285, source = "item", item = 20546, mats = { { 14048, 6 }, { 20520, 8 }, { 14256, 6 }, { 14227, 2 } } }, -- Runed Stygian Leggings
@@ -606,10 +606,10 @@ ns.SOURCES = {
     [18417] = { spell = 22869, objects = { { "Knot Thimblejack's Cache", { 2557 } } } },  -- Pattern: Mooncloth Gloves
     [18418] = { spell = 22870, objects = { { "Knot Thimblejack's Cache", { 2557 } } } },  -- Pattern: Cloak of Warding
     [18487] = { spell = 22902, vendors = { { "Shen'dralar Provisioner", { 2557 }, "AH" } }, drops = { { "Wildspawn Hellcaller", { 2557 }, "56-57" } } },  -- Pattern: Mooncloth Robe
-    [19215] = { spell = 23662, rep = { "Timbermaw Hold", "H" }, vendors = { { "Meilosh", { 361 }, "H" } } },  -- Pattern: Wisdom of the Timbermaw
+    [19215] = { spell = 23662, rep = { "Timbermaw Hold", "H" }, vendors = { { "Meilosh", { 361 }, "AH" } } },  -- Pattern: Wisdom of the Timbermaw
     [19216] = { spell = 23664, rep = { "Argent Dawn", "H" }, vendors = { { "Argent Quartermaster Hasana", { 85 }, "AH" }, { "Argent Quartermaster Lightspark", { 28 }, "AH" }, { "Quartermaster Miranda Breechlock", { 139 }, "AH" } } },  -- Pattern: Argent Boots
     [19217] = { spell = 23665, rep = { "Argent Dawn", "R" }, vendors = { { "Argent Quartermaster Hasana", { 85 }, "AH" }, { "Argent Quartermaster Lightspark", { 28 }, "AH" }, { "Quartermaster Miranda Breechlock", { 139 }, "AH" } } },  -- Pattern: Argent Shoulders
-    [19218] = { spell = 23663, rep = { "Timbermaw Hold", "R" }, vendors = { { "Meilosh", { 361 }, "H" } } },  -- Pattern: Mantle of the Timbermaw
+    [19218] = { spell = 23663, rep = { "Timbermaw Hold", "R" }, vendors = { { "Meilosh", { 361 }, "AH" } } },  -- Pattern: Mantle of the Timbermaw
     [19219] = { spell = 23666, rep = { "Thorium Brotherhood", "H" }, vendors = { { "Lokhtos Darkbargainer", { 1584 }, "AH" } } },  -- Pattern: Flarecore Robe
     [19220] = { spell = 23667, rep = { "Thorium Brotherhood", "R" }, vendors = { { "Lokhtos Darkbargainer", { 1584 }, "AH" } } },  -- Pattern: Flarecore Leggings
     [19764] = { spell = 24091, rep = { "Zandalar Tribe", "R" }, vendors = { { "Rin'wosho the Trader", { 33 }, "AH" } } },  -- Pattern: Bloodvine Vest
