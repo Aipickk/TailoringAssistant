@@ -13,6 +13,7 @@
 - The 67 patterns sold for Merchant's Favor at the camps of the Azeroth Commerce Authority (Alliance) and Durotar Supply and Logistics (Horde) show their Favor cost, the reputation they need and how to earn Merchant's Favor.
 - Opens next to the profession window when you open Tailoring, and closes when you switch to another profession or close it. Once you have moved the window, it always reopens where you left it. You can turn this off in the settings.
 - Item, recipe and zone names come from the game, so they appear in your client's language. The interface is in English and French.
+- **Camp tab**: the camp objects of the profession (Faction Banner (trainer, skill 20), Spinning Wheel (blueprint from the Unstable Sentinel, skill 140) and Loom (blueprint from Baroness Anastari, Stratholme, skill 300; its Bottled Screams also drop from her)), whether you know each one, and its materials. Below, every reputation your recipes ask for: your standing, how much you still need, and how to gain it (repeatable turn-ins with the items and how many, quests and zones). Recipes sold against a reputation also show how much you still need.
 
 ## Commands
 
@@ -65,6 +66,7 @@ The window uses Playfair Display SC and Lora, under the SIL Open Font License (l
 - Les 67 patrons vendus contre de la Faveur marchande aux camps de l'Autorité commerciale d'Azeroth (Alliance) et des Transports logistiques Durotar (Horde) affichent leur coût en Faveur, la réputation demandée et comment gagner de la Faveur marchande.
 - S'ouvre à côté de la fenêtre de métier quand tu ouvres la Couture, et se ferme quand tu passes à un autre métier ou que tu la fermes. Une fois que tu as déplacé la fenêtre, elle se rouvre toujours là où tu l'as laissée. Tu peux le désactiver dans les réglages.
 - Les noms des objets, des recettes et des zones viennent du jeu, dans la langue de ton client. L'interface est en français et en anglais.
+- **Onglet Camp** : les objets de camp du métier (Bannière de faction (maître, compétence 20), Rouet (plan sur la Sentinelle instable, compétence 140) et Métier à tisser (plan sur la Baronne Anastari, Stratholme, compétence 300 ; ses Cris en bouteille tombent aussi sur elle)), si tu connais chacun, et ses composants. En dessous, chaque réputation que demandent tes recettes : où tu en es, combien il te manque et comment la gagner (objets à rendre en boucle et combien, quêtes et zones). Les recettes vendues contre une réputation indiquent aussi combien il te manque.
 
 ## Commandes
 

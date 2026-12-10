@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.0
+
+- New **Camp** tab: the camp objects of the profession, whether you know each one, where to learn it and its materials: Faction Banner (trainer, skill 20), Spinning Wheel (blueprint from the Unstable Sentinel, skill 140) and Loom (blueprint from Baroness Anastari, Stratholme, skill 300; its Bottled Screams also drop from her).
+- Reputations in the Camp tab: every reputation your recipes ask for, your standing, how much you still need for the highest standing asked, and how to gain it (repeatable turn-ins with the items and how many, quests and zones).
+- Recipes sold against a reputation now show how much reputation you still need, or "reached".
+- Shorter tab names (Step, Shopping) so the four tabs fit.
+- Fix: Pattern: Bloodvine Leggings asks Zandalar Tribe Honored and Pattern: Bloodvine Boots asks Friendly (they said Revered).
+
 ## 1.1.2
 
 - Merchant's Favor help updated for the 8 December 2026 hotfixes: the new one-time camp quests "You're Hired!" (3 more crates: 25 Favor, 3000 reputation) and "Special Deliveries" (3 Craftsman's Writs: 30 Favor, 4000 reputation), and Craftsman's Writs, now one-time quests worth 175 / 225 / 300 reputation and up to 1g / 2g 50s / 6g (Journeyman / Expert / Artisan; Expert from level 20, Artisan from level 35).

@@ -613,8 +613,8 @@ ns.SOURCES = {
     [19219] = { spell = 23666, rep = { "Thorium Brotherhood", "H" }, vendors = { { "Lokhtos Darkbargainer", { 1584 }, "AH" } } },  -- Pattern: Flarecore Robe
     [19220] = { spell = 23667, rep = { "Thorium Brotherhood", "R" }, vendors = { { "Lokhtos Darkbargainer", { 1584 }, "AH" } } },  -- Pattern: Flarecore Leggings
     [19764] = { spell = 24091, rep = { "Zandalar Tribe", "R" }, vendors = { { "Rin'wosho the Trader", { 33 }, "AH" } } },  -- Pattern: Bloodvine Vest
-    [19765] = { spell = 24092, rep = { "Zandalar Tribe", "R" }, vendors = { { "Rin'wosho the Trader", { 33 }, "AH" } } },  -- Pattern: Bloodvine Leggings
-    [19766] = { spell = 24093, rep = { "Zandalar Tribe", "R" }, vendors = { { "Rin'wosho the Trader", { 33 }, "AH" } } },  -- Pattern: Bloodvine Boots
+    [19765] = { spell = 24092, rep = { "Zandalar Tribe", "H" }, vendors = { { "Rin'wosho the Trader", { 33 }, "AH" } } },  -- Pattern: Bloodvine Leggings
+    [19766] = { spell = 24093, rep = { "Zandalar Tribe", "F" }, vendors = { { "Rin'wosho the Trader", { 33 }, "AH" } } },  -- Pattern: Bloodvine Boots
     [20546] = { spell = 24901, objects = { { "Decoded True Believer Clippings", {  } } } },  -- Pattern: Runed Stygian Leggings
     [20547] = { spell = 24903, objects = { { "Decoded True Believer Clippings", {  } } } },  -- Pattern: Runed Stygian Boots
     [20548] = { spell = 24902, objects = { { "Decoded True Believer Clippings", {  } } } },  -- Pattern: Runed Stygian Belt
