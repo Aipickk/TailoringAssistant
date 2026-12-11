@@ -4,7 +4,7 @@
 ## Notes: Shows your next Tailoring step from 1 to 300, the cloth and thread you need, every pattern with its materials and where to get it, and the trainers of each rank.
 ## Notes-frFR: Affiche ta prochaine étape de Couture de 1 à 300, le tissu et le fil nécessaires, chaque patron avec ses composants et où le trouver, et les maîtres de chaque rang.
 ## Author: Aipickk
-## Version: 1.2.2
+## Version: 1.2.3
 ## Category: Professions
 ## Category-frFR: Métiers
 ## IconTexture: Interface\AddOns\TailoringAssistant\Media\Logo
