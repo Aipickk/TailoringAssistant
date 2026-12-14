@@ -9,6 +9,7 @@
 - Reminds you to train the next rank when you reach it, with the Tailoring trainers of your faction who teach it (in WoW Forever a trainer teaches every rank below its own: Journeyman trainers teach Apprentice, Expert trainers teach up to Journeyman, Artisan trainers up to Expert and Master trainers up to Artisan).
 - **To craft and wear yourself**: on the step page, up to 3 pieces to craft for your level, one per slot (cloth armor for Mages, Priests and Warlocks, cloaks for every class), with where to get the pattern. Pieces you already have, or slots where you already wear something as good, are left out; known recipes and recipes that still give skill points come first.
 - **Shopping tab**: everything you still need from your skill to 300, with what you already have in your bags (and your bank once opened). The bolts the route uses more of than it makes are listed as extra bolts to make, and their cloth is counted. A button hides what is ready.
+- **Auction House prices**: each missing material shows what it costs at the Auction House, with the total for the current step and for the whole shopping list. Prices come from your own Auction House searches, from Gold Rush when it is installed (full scans), or from Auctionator or TSM. The tooltip shows the price of one unit, where it comes from and how old it is. Materials sold by a merchant (threads, dyes, salt, flux, vials, spices...) are left out. Can be turned off in the settings.
 - **Recipes tab**: all 393 Tailoring recipes, with the skill they need, their materials and where to get each pattern: trainer; vendor with faction and zone; monster with zone and level; quest with zone and level; container. Recipes you know are shown in green, and a button hides them.
 - The 67 patterns sold for Merchant's Favor at the camps of the Azeroth Commerce Authority (Alliance) and Durotar Supply and Logistics (Horde) show their Favor cost, the reputation they need and how to earn Merchant's Favor.
 - Opens next to the profession window when you open Tailoring, and closes when you switch to another profession or close it. Once you have moved the window, it always reopens where you left it. You can turn this off in the settings.
@@ -19,6 +20,7 @@
 
 - `/tail`, `/tailoring` or `/couture`: show or hide the window
 - `/tail list` or `/tail courses`: open the shopping tab
+- **Prix à l'hôtel des ventes** : chaque composant qui manque affiche son prix à l'hôtel des ventes, avec le total pour l'étape en cours et pour toute la liste de courses. Les prix viennent de tes propres recherches à l'hôtel des ventes, de Gold Rush s'il est installé (relevés complets), ou d'Auctionator ou TSM. L'infobulle montre le prix d'une unité, d'où il vient et de quand il date. Les composants vendus par un marchand (fils, teintures, sel, flux, fioles, épices…) sont laissés de côté. Se désactive dans les réglages.
 - `/tail recipes` or `/tail recettes`: open the recipes tab
 - `/tail reset`: move the window back to its default position
 - `/tail minimap` or `/tail minicarte`: show or hide the minimap button
