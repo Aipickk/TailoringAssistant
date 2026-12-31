@@ -756,22 +756,22 @@ ns.SOURCES = {
     [254140] = { spell = 1257495, drops = { { "Venom Belcher", { 2017 }, "60-61" } } },  -- Pattern: Bottomless Reagent Bag
     [273099] = { spell = 1263032, drops = { { "Unstable Sentinel", { 16544 }, "" } } },  -- Blueprint: Spinning Wheel
     [273124] = { spell = 1263080, drops = { { "Baroness Anastari", { 2017 }, "59" } } },  -- Blueprint: Loom
-    [273972] = { spell = 1292941, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Pattern: Manaflare Pants
-    [273973] = { spell = 1292942, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Pattern: Manaflare Gloves
-    [273974] = { spell = 1292943, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Pattern: Manaflare Mantle
-    [273975] = { spell = 1292944, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Pattern: Manaflare Boots
-    [273988] = { spell = 1292957, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Pattern: Pants of Conviction
-    [273989] = { spell = 1292958, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Pattern: Gloves of Conviction
-    [273990] = { spell = 1292959, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Pattern: Mantle of Conviction
-    [273991] = { spell = 1292960, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Pattern: Treads of Conviction
-    [273992] = { spell = 1292961, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Pattern: Leggings of Conviction
-    [273993] = { spell = 1292962, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Pattern: Handguards of Conviction
-    [273994] = { spell = 1292963, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Pattern: Pauldrons of Conviction
-    [273995] = { spell = 1292964, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Pattern: Boots of Conviction
-    [274008] = { spell = 1292977, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Pattern: Demonheart Leggings
-    [274009] = { spell = 1292978, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Pattern: Demonheart Gloves
-    [274010] = { spell = 1292979, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Pattern: Demonheart Spaulders
-    [274011] = { spell = 1292980, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } } },  -- Pattern: Demonheart Boots
+    [273972] = { rep = { "Guardians of Hyjal", "F" }, spell = 1292941, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } }, note = "AISARRA_LEGS", noteItems = { 274020, 274030 } },  -- Pattern: Manaflare Pants
+    [273973] = { spell = 1292942, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } }, note = "AISARRA_GLOVES", noteItems = { 274020, 274030 } },  -- Pattern: Manaflare Gloves
+    [273974] = { spell = 1292943, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } }, note = "AISARRA_SHOULDERS", noteItems = { 274020, 274030 } },  -- Pattern: Manaflare Mantle
+    [273975] = { spell = 1292944, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } }, note = "AISARRA_BOOTS", noteItems = { 274020, 274030 } },  -- Pattern: Manaflare Boots
+    [273988] = { rep = { "Guardians of Hyjal", "F" }, spell = 1292957, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } }, note = "AISARRA_LEGS", noteItems = { 274020, 274030 } },  -- Pattern: Pants of Conviction
+    [273989] = { spell = 1292958, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } }, note = "AISARRA_GLOVES", noteItems = { 274020, 274030 } },  -- Pattern: Gloves of Conviction
+    [273990] = { spell = 1292959, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } }, note = "AISARRA_SHOULDERS", noteItems = { 274020, 274030 } },  -- Pattern: Mantle of Conviction
+    [273991] = { spell = 1292960, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } }, note = "AISARRA_BOOTS", noteItems = { 274020, 274030 } },  -- Pattern: Treads of Conviction
+    [273992] = { rep = { "Guardians of Hyjal", "F" }, spell = 1292961, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } }, note = "AISARRA_LEGS", noteItems = { 274020, 274030 } },  -- Pattern: Leggings of Conviction
+    [273993] = { spell = 1292962, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } }, note = "AISARRA_GLOVES", noteItems = { 274020, 274030 } },  -- Pattern: Handguards of Conviction
+    [273994] = { spell = 1292963, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } }, note = "AISARRA_SHOULDERS", noteItems = { 274020, 274030 } },  -- Pattern: Pauldrons of Conviction
+    [273995] = { spell = 1292964, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } }, note = "AISARRA_BOOTS", noteItems = { 274020, 274030 } },  -- Pattern: Boots of Conviction
+    [274008] = { rep = { "Guardians of Hyjal", "F" }, spell = 1292977, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } }, note = "AISARRA_LEGS", noteItems = { 274020, 274030 } },  -- Pattern: Demonheart Leggings
+    [274009] = { spell = 1292978, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } }, note = "AISARRA_GLOVES", noteItems = { 274020, 274030 } },  -- Pattern: Demonheart Gloves
+    [274010] = { spell = 1292979, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } }, note = "AISARRA_SHOULDERS", noteItems = { 274020, 274030 } },  -- Pattern: Demonheart Spaulders
+    [274011] = { spell = 1292980, vendors = { { "Aisarra Nightmeadow", { 616 }, "AH" } }, note = "AISARRA_BOOTS", noteItems = { 274020, 274030 } },  -- Pattern: Demonheart Boots
     [275580] = { spell = 1297120, rep = { "Cenarion Circle", "F" }, vendors = { { "Mishta", { 1377 }, "AH" } } },  -- Pattern: Venomspew Gloves
     [275581] = { spell = 1297121, rep = { "Cenarion Circle", "H" }, vendors = { { "Mishta", { 1377 }, "AH" } } },  -- Pattern: Venomspew Cord
     [275582] = { spell = 1297122, rep = { "Cenarion Circle", "H" }, vendors = { { "Mishta", { 1377 }, "AH" } } },  -- Pattern: Venomspew Footpads
@@ -910,7 +910,7 @@ ns.SOURCES = {
     [249430] = { note = "MADE_ALCHEMY" },
     [249431] = { note = "MADE_ALCHEMY" },
     [273131] = { note = "CAMP_REAGENT" },
-    [274030] = { note = "CAMP_REAGENT" },
+    [274030] = { note = "RAID_ESSENCE" },
 }
 
 -- Tailoring trainers (Wowhead "Tailoring Overview" guide for Forever, 21

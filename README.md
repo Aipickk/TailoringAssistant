@@ -24,6 +24,7 @@
 - `/tail recipes` or `/tail recettes`: open the recipes tab
 - `/tail reset`: move the window back to its default position
 - `/tail minimap` or `/tail minicarte`: show or hide the minimap button
+- `/tail news`: what's new in the latest version (this window also opens once after each update)
 - `/tail help` or `/tail aide`: list the commands
 
 ## Minimap button and settings
@@ -77,6 +78,7 @@ The window uses Playfair Display SC and Lora, under the SIL Open Font License (l
 - `/couture recettes` ou `/couture recipes` : ouvrir l'onglet Recettes
 - `/couture reset` : replacer la fenêtre à sa position de départ
 - `/couture minicarte` ou `/couture minimap` : afficher ou cacher le bouton de la minicarte
+- `/couture nouveautes` : les nouveautés de la dernière version (cette fenêtre s'ouvre aussi une fois après chaque mise à jour)
 - `/couture aide` ou `/couture help` : lister les commandes
 
 ## Bouton de la minicarte et réglages

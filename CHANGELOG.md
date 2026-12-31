@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.4.0
+
+English:
+- The 4 leggings patterns of Aisarra Nightmeadow (Summit of Eternity, Mount Hyjal 71.0, 51.2) now show what they need: Friendly with the Guardians of Hyjal and the quest Friendly Advice, with their price (1 Seal of Armorcrafting, given by the quest, or 8 Malleable Essence of Nature, from disenchanted raid loot).
+- Her 12 gloves, shoulders and boots patterns now show the specialization they need (Gloves, Shoulders or Boots) and their price (1 Seal of Armorcrafting or 6 Malleable Essence of Nature). They need more Guardians of Hyjal reputation than the leggings; the exact standing is not known yet.
+- Camp tab: the Guardians of Hyjal are added to the reputations, with your standing, what you still need for Friendly and how to gain it (Hyjal Summit bosses and monsters, quests).
+- What's new window: after each update, the changes open once at login (never in combat, nothing on a fresh install). "Don't show again" box, and /tail news opens it again.
+
+Français :
+- Les 4 patrons de jambières d'Aisarra Noctepré (sommet de l'Éternité, mont Hyjal 71.0, 51.2) indiquent maintenant ce qu'il faut : être Amical avec les Gardiens d'Hyjal et avoir fini la quête Friendly Advice, avec leur prix (1 Seal of Armorcrafting, donné par la quête, ou 8 Malleable Essence of Nature, obtenues en désenchantant du butin de raid).
+- Ses 12 patrons de gants, d'épaulières et de bottes indiquent maintenant la spécialisation demandée (Gants, Épaules ou Bottes) et leur prix (1 Seal of Armorcrafting ou 6 Malleable Essence of Nature). Il faut plus de réputation des Gardiens d'Hyjal que pour les jambières ; le rang exact n'est pas encore connu.
+- Onglet Camp : les Gardiens d'Hyjal sont ajoutés aux réputations, avec où tu en es, ce qu'il te manque pour Amical et comment la gagner (boss et monstres du Sommet d'Hyjal, quêtes).
+- Fenêtre des nouveautés : après chaque mise à jour, les changements s'ouvrent une fois à la connexion (jamais en combat, rien sur une installation neuve). Case « Ne plus afficher », et /couture nouveautes la rouvre.
+
 ## 1.3.0
 
 English:
